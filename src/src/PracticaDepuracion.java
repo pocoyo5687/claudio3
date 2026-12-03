@@ -63,7 +63,7 @@ public class PracticaDepuracion {
         boolean existe = existeNumero(datos, 8);
         System.out.println("¿Existe el 8 en el vector? Esperado: true. Resultado: " + existe);
         
-        
+        //CAMBIO7
         System.out.println("\n--- DEBUG 7. DIAGONAL DE LA MATRIZ ---");
         int[][] matrizCuadrada = {
             {8, 5, 2},
