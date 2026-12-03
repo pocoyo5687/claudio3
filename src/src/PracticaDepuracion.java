@@ -57,7 +57,7 @@ public class PracticaDepuracion {
         int max = buscarMaximo(datos);
         System.out.println("El valor máximo esperado es 23. Resultado: " + max);
 
-        
+        //CAMBIO6
         System.out.println("\n--- DEBUG 6. BUSCAR NÚMERO ---");
         // Buscamos el 8, que sí existe en el vector
         boolean existe = existeNumero(datos, 8);
