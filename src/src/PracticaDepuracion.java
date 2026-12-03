@@ -49,7 +49,7 @@ public class PracticaDepuracion {
         }
 
         
-        
+        //CAMBIO5
         // 4. PRUEBA DE BÚSQUEDA DE MÁXIMO
         int[] datos = {12, 5, 23, 8, 2};
         System.out.println("\n--- DEBUG 5. BUSCAR MÁXIMO ---");
