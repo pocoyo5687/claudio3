@@ -23,7 +23,7 @@ public class PracticaDepuracion {
         }
         System.out.println("Total de aprobados: " + aprobados);
 
-        
+        //CAMBIO2
         //Obtenemos las sumas de las notas pares
         System.out.println("--- DEBUG 2. SUMA DE NOTAS ---");
         int resultadoNotas = sumarNotas(notas);
