@@ -35,7 +35,7 @@ public class PracticaDepuracion {
         int resultadoPares = sumarValoresPares(notas);
         System.out.println("Total de las notas pares: " + resultadoPares);
         
-        
+        //CAMBIO4
         System.out.println("\n--- DEBUG 4. LISTADO DE RECUPERACIÓN ---");
         int contador = 0;
         while (contador < notas.length) {
