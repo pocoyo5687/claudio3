@@ -12,7 +12,7 @@ public class PracticaDepuracion {
         final int NOTA_APROBADO = 5;
         int[] notas = {7, 4, 5, 9, 3};
         int aprobados = 0;
-
+        //CAMBIO 1
         //Método para sacar el número de aprobados.
         System.out.println("--- DEBUG 1. ANÁLISIS DE APROBADOS ---");
         for (int i = 0; i < notas.length; i++) {
